@@ -1,4 +1,6 @@
-## Alan Watts Web Resources
+## Philosophers
+
+### Alan Watts Web Resources
 
 > Alan Watts was an influential philosopher who reached into several schools of thought.
 
