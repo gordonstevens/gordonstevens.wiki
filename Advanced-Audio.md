@@ -8,7 +8,7 @@ Can use multiple avenues, including sound, speech, flickering lights, and tactil
 
 Most audio solutions **require headphones or earbuds!**
 
-[BrainAural](https://brainaural.com/) by [[Dr. Ir. Stéphane Pigeon]] Free, web-based
+[BrainAural](https://brainaural.com/) by Dr. Ir. Stéphane Pigeon. Free, web-based
 
 [Gnaural](https://gnaural.sourceforge.net/) Open-sourced sound software, been around forever, and is Java. Runs on almost anything which supports Java. Not the greatest, but it is free. Worth a shot. Be sure to download the ready-made presets from the downloads page.
 
