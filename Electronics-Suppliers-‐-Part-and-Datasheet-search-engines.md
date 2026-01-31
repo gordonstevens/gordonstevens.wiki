@@ -1,6 +1,12 @@
-### Special Websites
+### Parts and Datasheets search engines
 
 - [partsdirect](https://thepartsdirect.com/): Powered by the TTi/Mouser backend, finds parts across [lots of distributors](https://thepartsdirect.com/distributors/listing/all). Very nice for the datasheets too.
+- [All Data Sheet](https://www.alldatasheet.com/): Over 50 million semiconductor datasheets. Excellent. Choose by manufacturer.
+- [datasheets.com](https://www.datasheets.com/): Very clean website, not as many datasheets, still a lot to choose from, by manufacturer.
+- [Datasheets 360](https://www.datasheets360.com/): Find Any Electronic Component. The world's most comprehensive source of datasheets and distributor pricing.
+- [findchips](https://www.findchips.com/): Electronic part search
+- [Component Search Engine](https://componentsearchengine.com/): Free access to schematic symbols, PCB footprints and 3D models.
+- [OEMsTrade](https://www.oemstrade.com/): Source electronic component parts from distributors and manufacturers worldwide.
 
 ### Electronics Suppliers (GTA)
 
