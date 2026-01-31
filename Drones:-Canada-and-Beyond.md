@@ -4,6 +4,7 @@
 - NAV Canada: [Drone Flight Planning](https://www.navcanada.ca/en/flight-planning/drone-flight-planning.aspx), [Quick links to flight plan, weather, NOTAMs RVR, Airport Diagrams, Sunrise/Sunset Calculator](https://spaces.navcanada.ca/workspace/flightplanning/), [VFR Phraseology](https://www.navcanada.ca/en/vfr-phraseology.pdf), [Operational Guides](https://www.navcanada.ca/en/aeronautical-information/operational-guides.aspx), [Aviation Weather Services Guide](https://www.navcanada.ca/en/aviation-weather-services-guide.pdf) 
 - [Flightplandatabase.com](https://flightplandatabase.com/): [METAR Decoder](https://flightplandatabase.com/METAR?s=KSBP+250356Z+AUTO+32006KT+8SM+FU+CLR+12%2F09+A2995+RMK+AO2+SLP142+T01220094+TSNO), [Tools](https://flightplandatabase.com/tools)
 - [LiveATC](https://www.liveatc.net/): Listen to ATC towers live
+- [FlightRadar24](https://flightradar24.com/): Track air traffic
 ### Drone Clubs and Associations
 - [Model Aeronautics Association of Canada "MAAC"](https://www.maac.ca/en/)
 - [Aerial Evolution Association of Canada](https://www.aerialevolution.ca/)
@@ -35,9 +36,9 @@
 - [rotorgeeks](https://rotorgeeks.com/): North York, Toronto, Ontario, Canada
 - [DJI Shop Canada (Official, for Repairs)](https://djishopcanada.com/locations.html): Woodbridge, Ontario
 - [Volatus Drones](https://volatusdrones.ca/) Vaughan, Ontario
-- [RotoRev](https://rotorev.com/): Mississauga, Ontario
+- ~~[RotoRev](https://rotorev.com/): Mississauga, Ontario~~
 - [Rotor Village](https://rotorvillage.ca/): Manitoba, Canada
-- [Drone Shop Canada](https://droneshopcanada.ca/) Calgary, Alberta
+- ~~[Drone Shop Canada](https://droneshopcanada.ca/) Calgary, Alberta~~
 ### Drone Shops (USA)
 - [Rotor Riot](https://rotorriot.com/): Orlando, Florida, USA. Has a lot FPV, etc.
 ### Drone Articles
