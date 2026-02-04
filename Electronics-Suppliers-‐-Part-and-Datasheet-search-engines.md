@@ -58,6 +58,10 @@
 - [Seeed studio](https://www.seeedstudio.com/): Ships from China, Germany, and the USA. Sells lots of Single-board computers, including BeagleBoards, XIAO dev boards, NVIDIA Jetson, and some robotics kits including low-cost, popular SO-ARM101 kits.
 - [DFRobot](https://www.dfrobot.com/): Official store for LattePanda, and sells more brands as well. Global shipping! [Interesting company history](https://www.dfrobot.com/about-us).
 
+### 3D Printing Supplies
+
+- [Digit Makers (Toronto)](https://www.digitmakers.ca/): Great pricing! They sell rainbow transparent PLA filament!
+
 ### Random
 
 - [Tag-Connect](https://www.tag-connect.com/): A solution to get rid of JTAGs, with many debugger instructions and so forth.
