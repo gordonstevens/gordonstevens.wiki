@@ -7,7 +7,6 @@ Welcome to the gordonstevens wiki!
 - [Main Website](https://www.gordonstevens.ca/)
 - [LinkedIn](https://www.linkedin.com/in/gordonstevens)
 - [Instagram](https://www.instagram.com/canadacoder)
-- [Invitation App](https://invitation.app/@gordonstevens)
 - [Github](https://github.com/gordonstevens)
 - [Kaggle](https://www.kaggle.com/gordonstevens)
 - [ORCiD](https://orcid.org/0000-0002-9976-9236)
